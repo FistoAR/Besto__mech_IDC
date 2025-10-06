@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", serif;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+.page {
+    /* min-height: 95vh;
+    max-height: 95vh; */
+    background-color: white;
+    margin: 0.5em;
+}
+
+
+
+/******************************************************************************** Global  ****************************************************/
+
+.page .topsec,
+.page .bottomsec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 7%;
+}
+
+.page .midsec {
+    height: 86%;
+    overflow: hidden;
+}
+
+.page .topsec img,
+.page .bottomsec img {
+    width: 94%;
+}
+
+
+.back-top-wrapper {
+  position: fixed;
+  bottom: 8%;
+  right: 5%;
+  width: 55px;
+  height: 55px;
+  padding: 2.5px;
+  background: linear-gradient(to right, #60ecf4, #43be9f);
+  border-radius: 50%;
+  z-index: 1000;
+}
+
+.back-top-button {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.back-top-button i {
+  font-size: 24px;
+  background: linear-gradient(to right, #60ecf4, #43be9f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-top-button:hover i {
+  opacity: 0.8;
+}
+
+
+
+/******************************************************************************** page 1  ****************************************************/
+
+.timing-pulley-top{
+    height: 33%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #0C4280;
+}
+
+.timing-pulley-top img:first-child{
+    width: 32%;
+}   
+.timing-pulley-top img:last-child{
+   width: 50%;
+}
+
+.timing-pulley-bottom{
+    height:67%;
+    display: flex;
+}
+
+.timing-pulley-bottom .pulley-left{
+    height: 100%;
+    width: 40%;
+    padding: 0 3%;
+}
+
+.pulley-left img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.timing-pulley-bottom .pulley-right{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-right:2%;
+}
+
+.pulley-right img:first-child{
+    height: 50%;
+}
+
+.pulley-right img:nth-child(2){
+   width: 100%;
+}
+
+
+/******************************************************************************** pulley tables  ****************************************************/
+
+
+.title{
+    height: 3%;
+    width: 87%;
+    text-align: left; 
+    font-weight: 500 ;
+    font-family: 'Fieldwork Geo Fat', sans-serif;
+    font-size: 0.95vw;
+}
+
+.table{
+    height: 81%;
+    max-height: 81%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 87%;
+}
+
+.table img{
+    height: 100%;
+    width: auto;
+}
+
+.imges{
+    height: 14%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 87%;
+}
+
+.imges img {
+    height: 100%;          
+    width: auto;          
+    object-fit: contain;  
+    flex-shrink: 0;      
+}  
